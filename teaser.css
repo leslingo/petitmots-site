@@ -36,3 +36,11 @@
 .tz-row > [class*="col-"] { display:flex; }
 .tz-row .tz-app, .tz-row .tz-sing { width:100%; }
 .tz-parents ul { list-style: disc; padding-left: 1.4em; margin: 0 0 14px; } .tz-parents li { margin-bottom:4px; }
+
+/* PetitMots new mascot (Letter-Puff Buddy) logo */
+.navbar-brand img.pm-logo-h { width: 200px; height: auto; display: block; }
+@media (max-width: 991px) { .navbar-brand img.pm-logo-h { width: 176px; } }
+@media (max-width: 380px) { .navbar-brand img.pm-logo-h { width: 156px; } }
+.pm-logo-band { background-color: #fff1e0; padding: 16px 0 10px; text-align: center; }
+.pm-logo-band .pm-logo-sq { height: 190px; width: auto; display: inline-block; }
+@media (max-width: 575px) { .pm-logo-band .pm-logo-sq { height: 150px; } }
